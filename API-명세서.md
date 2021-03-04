@@ -16,6 +16,8 @@
 `return string`
 
 
+***
+
 # 게시물
 ## 작성
 `POST /posts`  
